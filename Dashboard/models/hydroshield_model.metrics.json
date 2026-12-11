@@ -1,0 +1,60 @@
+{
+  "model_name": "RandomForestClassifier",
+  "dataset_rows": 180,
+  "train_rows": 144,
+  "test_rows": 36,
+  "class_distribution": {
+    "AMAN": 60,
+    "SIAGA": 60,
+    "BAHAYA": 60
+  },
+  "accuracy": 1.0,
+  "precision_weighted": 1.0,
+  "recall_weighted": 1.0,
+  "f1_weighted": 1.0,
+  "confusion_matrix": [
+    [
+      12,
+      0,
+      0
+    ],
+    [
+      0,
+      12,
+      0
+    ],
+    [
+      0,
+      0,
+      12
+    ]
+  ],
+  "labels": [
+    "AMAN",
+    "SIAGA",
+    "BAHAYA"
+  ],
+  "per_class_report": {
+    "AMAN": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "SIAGA": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "BAHAYA": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    }
+  },
+  "source_dataset": "Baseline Simulasi Awal",
+  "is_simulated_baseline": true,
+  "trained_at": "2026-12-07T14:18:11+07:00"
+}

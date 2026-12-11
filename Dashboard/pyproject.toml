@@ -1,0 +1,33 @@
+[project]
+name = "hydroshield-dashboard"
+version = "0.1.0"
+description = "Dashboard monitoring dan kontrol real-time HYDROSHIELD berbasis Streamlit dan MQTT"
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.28.0",
+    "joblib>=1.4.0",
+    "paho-mqtt>=2.1.0",
+    "pandas>=2.2.0",
+    "plotly>=6.0.0",
+    "python-dotenv>=1.0.0",
+    "scikit-learn>=1.5.0",
+    "streamlit>=1.40.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "ruff>=0.9.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+src = ["src", "simulator", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "B", "UP"]
